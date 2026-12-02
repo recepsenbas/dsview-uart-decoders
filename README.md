@@ -4,6 +4,8 @@ Line-oriented UART protocol decoders for [DSView](https://github.com/DreamSource
 
 The project turns byte-by-byte UART captures into readable AT-command conversations and provides a chronological two-channel view with packet-relative timestamps.
 
+![Dual UART Lines decoding results](docs/media/dual-uart-results.png)
+
 ## Included decoders
 
 ### Dual UART Lines
@@ -90,7 +92,34 @@ A YouTube demonstration showing live DSLogic capture, decoder configuration and 
 
 ## Screenshots
 
-Screenshots are being prepared. See [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md) for the requested captures and filenames.
+### Live two-channel capture
+
+The decoder reads both raw UART signals while the result table keeps complete messages in chronological order.
+
+![DSView waveform and decoded UART conversation](docs/media/dual-uart-waveform.png)
+
+<details>
+<summary>Open the full DSView session screenshot</summary>
+
+![Full DSView capture session](docs/media/full-session.png)
+
+</details>
+
+### Before and after
+
+The built-in ASCII view emits one result row per byte. The line-oriented decoder groups those bytes into complete messages with packet timestamps and channel information.
+
+| Byte-by-byte UART output | Dual UART Lines output |
+| --- | --- |
+| <img src="docs/media/before-byte-view.png" alt="Byte-by-byte UART decoding" width="480"> | <img src="docs/media/dual-uart-results.png" alt="Line-oriented dual UART decoding" width="480"> |
+
+### Configuration and column visibility
+
+| Decoder settings | Selectable result columns |
+| --- | --- |
+| <img src="docs/media/dual-uart-settings.png" alt="Dual UART Lines decoder settings" width="420"> | <img src="docs/media/column-visibility.png" alt="Selectable decoding result columns" width="420"> |
+
+Additional image details are documented in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
 
 ## Development
 

@@ -1,63 +1,41 @@
-# Screenshot checklist
+# Project screenshots
 
-Please add the following PNG files to `docs/media/`. Use the exact filenames so they can be embedded in the main README without renaming.
+The repository includes the following DSView captures.
 
-## 1. Final decoding-results table
+## `dual-uart-results.png`
 
-Filename: `dual-uart-results.png`
+The primary project image. It demonstrates:
 
-Include:
+- Time, Channel and Message columns
+- Chronological CH0 and CH1 traffic
+- CH1 emphasis
+- `+CPIN: READY` and `OK` sharing one packet timestamp
 
-- Decoder name: Dual UART Lines
-- Time, Channel and Message column headers
-- At least two CH0 rows and two CH1 rows
-- Two consecutive response lines sharing the same packet timestamp
-- One emphasized CH1 row
+## `dual-uart-settings.png`
 
-Recommended example traffic:
+The Dual UART Lines configuration dialog with channel mapping, baud rate, framing, inversion and packet-gap settings.
 
-```text
-CH1  AT+CPIN?
-CH0  +CPIN: READY
-CH0  OK
-CH1  AT+CSQ
-CH0  +CSQ: 20,99
-CH0  OK
-```
+## `column-visibility.png`
 
-## 2. Decoder settings
+DSView's Decoding Results settings, showing that Time, Channel, Message and Warnings can be enabled independently.
 
-Filename: `dual-uart-settings.png`
+## `dual-uart-waveform.png`
 
-Include the complete settings dialog with:
+A concise live-capture view containing both raw logic channels, decoder lanes and the decoded conversation.
 
-- UART CH0 and UART CH1 mappings
-- Baud rate
-- Data bits and parity
-- Invert options
-- New packet gap setting
-- Highlight CH1 option
+## `full-session.png`
 
-## 3. Waveform and decoded results together
+The complete DSView application view from the same hardware capture.
 
-Filename: `dual-uart-waveform.png`
+## `before-byte-view.png`
 
-Include:
+The built-in byte-by-byte ASCII result used in the README comparison.
 
-- Both raw digital channels
-- Visible UART activity
-- Decoder annotation rows
-- Decoding Results panel
+## Capture environment
 
-## 4. Optional before/after comparison
+- DSView 1.3.2
+- DSLogic Plus
+- 115200 baud UART
+- Two logic channels
 
-Filename: `before-after.png`
-
-Show the built-in byte-by-byte ASCII result beside the line-oriented decoder output. This is especially useful for the project page and YouTube thumbnail.
-
-## Capture guidance
-
-- Hide unrelated application windows and personal information.
-- Use a capture with harmless example commands.
-- Prefer a sharp PNG at the display's native resolution.
-- Keep DSView's dark theme if possible; it makes the UART traffic easier to read.
+The captures were supplied by the project author from a live hardware session.
