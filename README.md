@@ -90,6 +90,8 @@ Packet grouping is evaluated independently per channel. Consecutive lines such a
 
 A YouTube demonstration showing live DSLogic capture, decoder configuration and AT-command traffic will be added here.
 
+![YouTube video thumbnail](docs/media/youtube-thumbnail.png)
+
 ## Screenshots
 
 ### Live two-channel capture

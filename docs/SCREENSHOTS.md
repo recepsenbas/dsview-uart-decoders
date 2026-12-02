@@ -31,6 +31,10 @@ The complete DSView application view from the same hardware capture.
 
 The built-in byte-by-byte ASCII result used in the README comparison.
 
+## `youtube-thumbnail.png`
+
+The 16:9 cover image prepared for the installation and live-decoding demonstration video.
+
 ## Capture environment
 
 - DSView 1.3.2
