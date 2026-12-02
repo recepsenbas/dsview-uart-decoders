@@ -1,0 +1,29 @@
+name: Decoder or collaboration proposal
+description: Suggest a feature, protocol decoder or hardware collaboration
+title: "[Proposal]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Describe the device, protocol and desired decoded output.
+    validations:
+      required: true
+  - type: textarea
+    id: material
+    attributes:
+      label: Available technical material
+      description: Datasheets, protocol notes, captures or test hardware that can be shared.
+  - type: dropdown
+    id: collaboration
+    attributes:
+      label: Collaboration type
+      options:
+        - Community feature request
+        - Custom decoder collaboration
+        - Hardware validation
+        - Documentation or testing
+    validations:
+      required: true
