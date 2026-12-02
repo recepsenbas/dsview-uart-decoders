@@ -88,9 +88,11 @@ Packet grouping is evaluated independently per channel. Consecutive lines such a
 
 ## Demo video
 
-A YouTube demonstration showing live DSLogic capture, decoder configuration and AT-command traffic will be added here.
+Watch the complete installation and live DSLogic demonstration on YouTube:
 
-![YouTube video thumbnail](docs/media/youtube-thumbnail.png)
+[![Watch the DSView Dual UART Decoder demonstration](docs/media/youtube-thumbnail.png)](https://youtu.be/mSHQ5B1Vkns)
+
+Direct link: https://youtu.be/mSHQ5B1Vkns
 
 ## Screenshots
 
